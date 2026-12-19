@@ -224,6 +224,11 @@ sandbox because no `execpromises` are installed.
   destructive phase, never weaken path validation for performance, and never
   hide partial failures.
 
+## Security maintenance
+
+Keep the private report link in `.github/SECURITY.md` and the issue chooser
+aligned. Verify private reporting in GitHub before changing either link.
+
 ## GitHub Actions pin maintenance
 
 The only workflow is `.github/workflows/agent-knowledge-validation.yml`.
