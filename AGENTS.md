@@ -228,6 +228,8 @@ sandbox because no `execpromises` are installed.
 
 Keep the private report link in `.github/SECURITY.md` and the issue chooser
 aligned. Verify private reporting in GitHub before changing either link.
+Review weekly Actions updates in `.github/dependabot.yml` against upstream
+release tags and keep each full SHA and version comment in sync.
 
 ## GitHub Actions pin maintenance
 
